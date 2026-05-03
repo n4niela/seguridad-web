@@ -1,11 +1,11 @@
 const mysql = require('mysql2');
 
 const connection = mysql.createConnection({
-    host: '127.0.0.1',
+    host: 'tramway.proxy.rlwy.net',
     user: 'root',
-    password: 'salchipapa123',
-    database: 'seguridad_web',
-    port: 3307
+    password: 'lkKkyMbFBgyjBMmvXrCfhupLGVWGptqp',
+    database: 'railway',
+    port: 25014
 });
 
 connection.connect((err) => {
@@ -13,7 +13,7 @@ connection.connect((err) => {
         console.error('Error de conexión:', err);
         return;
     }
-    console.log('Conectado a la base de datos');
+    console.log('Conectado a la base de datos en la nube');
 });
 
 module.exports = connection;
